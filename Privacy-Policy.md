@@ -1,5 +1,3 @@
-# Privacy Policy
-
 Web-Picker is committed to protecting your privacy. This Privacy Policy explains our practices regarding data collection and usage for our Chrome extension.
 
 ## Information We Collect
